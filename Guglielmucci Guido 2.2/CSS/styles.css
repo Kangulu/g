@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.wrapper{
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fafafa;
+    color: #f8f8f8;
+}
+
+.header {
+    width: 100%;
+    padding: 4rem 0;
+}
+
+.logo {
+    float: left;
+    width: auto;
+    padding-left: 2rem;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #ff6600;
+}
+
+.navigation {
+    float: right;
+    width: 60vw;
+    
+}
+
+.navigation ul {
+    list-style: none;
+    margin-top: 3vh;
+    margin-right: 3vw;
+    text-align: right;
+}
+
+.navigation ul li {
+    display: inline-block;
+    margin-left: 3vw;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    color: #f1f5f9;
+    font-size: 1rem;
+}
+
+.navigation ul li a:hover {
+    text-decoration: underline;
+}
+
+.container{
+    width: 100vw;   
+    height: 80vh; 
+    background-image: url('../IMAGES/backgrpund.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    width: 40vw;
+    height: 40vh;
+    background: rgba(0,0,0,0.1);
+    margin: 2rem 1rem;
+    
+}
+
+.overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin: 1em 1em;
+    padding: 0.8rem 1.5rem;
+    background: #f9e167;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.3rem;
+    
+}
+
+.cta-btn:hover {
+    background: #f9e167;
+}
+.bookingContainer {
+    width: 90vw;
+    margin: 0 auto;
+    padding: 3rem 0;
+    background: #ffffff;
+}
+
+
+.bookingText,
+.bookingForm {
+    display: inline-block;
+    vertical-align: top;
+    font-size: 1rem;
+}
+
+.bookingText {
+    width: 45vw;
+    padding: 0 2rem;
+    color: #000000;
+}
+
+.bookingForm {
+    width: 40vw;
+    background: #f9fafb;
+    margin-top: 3rem;
+    padding: 3rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.08);
+}
+
+.bookingForm input {
+    width: 100%;
+    padding: 0.9rem;
+    margin-bottom: 1.2rem;
+    border: 0.1rem solid #ddd;
+    border-radius: 0.4rem;
+    background: #ffffff;
+    font-size: 1rem;
+}
+
+.bookingText img {
+    width: 100%;
+    display: block;
+    margin: 1rem 0;
+}
+
+.contact{
+    height: 70vh;
+    text-align: center;
+   
+}
+
+.contact h2{
+    margin-top: 2rem;
+    color: #000000;
+}
+
+.footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: #b1b1b1;
+}
+
+/* Responsive Code */
+@media (max-width: 480px) {
+  .logo h1 {
+    font-size: 1.6rem;
+  }
+
+  .navigation ul li a {
+    font-size: 0.95rem;
+  }
+
+  .overlay h1 {
+    font-size: 1.7rem;
+  }
+
+  .cta-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 0.75rem 0;
+  }
+
+  .bookingForm input {
+    padding: 0.8rem;
+  }
+}

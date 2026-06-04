@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The travel Quest</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+<body class="wrapper">
+    <div class="container">
+        <header class="header">
+            <div class>
+                <div class="logo"><h1>The travel Quest</h1></div>
+                <nav class="navigation">
+                    <ul>
+                        <li><a href="#flights">Flights</a></li>
+                        <li><a href="#hotels">Hotels</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="cta">
+            <div class="overlay">
+                <h1>Why we fly?</h1>
+                <p> We travel because some chapters of our story
+                    can only be written in places we've never been, 
+                    with people we haven't met yet, and through moments 
+                    we never saw coming
+                </p>
+                <a href="#flights" class="cta-btn">Start your next dream</a>
+            </div>
+        </div>
+    </div>
+    <div class="bookingContainer" id="flights">
+        <div>
+            <div class="bookingText">
+                <h2>Flights & Cruises</h2>
+                <img src="./IMAGES/fly.webp" alt="Flight booking">
+            </div>
+            <div class="bookingForm">
+                <form>
+                    <label for="departure">Departure</label>
+                    <input type="text" id="departure" placeholder="Departure">
+
+                    <label for="destination">Destination</label>
+                    <input type="text" id="destination" placeholder="Destination">
+
+                    <label for="travelDate">Travel Date</label>
+                    <input type="date" id="travelDate">
+
+                    <label for="return">Return</label>
+                    <input type="date" id="return">
+
+                    <button type="submit" class="cta-btn">Search</button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <div class="bookingContainer" id="hotels">
+        <div>
+            <div class="bookingForm">
+                <form>
+                    <label for="booking_departure">Departure</label>
+                    <input type="text" id="booking_departure" placeholder="Departure">
+
+                    <label for="booking_destination">Destination</label>
+                    <input type="text" id="booking_destination" placeholder="Destination">
+
+                    <label for="booking_travelDate">Travel Date</label>
+                    <input type="date" id="booking_travelDate">
+
+                    <label for="booking_return">Return</label>
+                    <input type="date" id="booking_return">
+
+                    <button type="submit" class="cta-btn">Search</button>
+
+                </form>
+            </div>
+            <div class="bookingText">
+                <h2>Hotels</h2>
+                <img src="./IMAGES/hotel.webp" alt="Hotels">
+                
+            </div>
+
+
+        </div>
+    </div>
+    <div class="contact" id="contact">
+        <div>
+            <h2>Contact Form</h2>
+            <form class="bookingForm">
+                <input type="text" placeholder="Name">
+                <input type="text" placeholder="Surname">
+                <input type="text" placeholder="email">
+                <input type="text" placeholder="phone">
+                <button type="submit" class="cta-btn">Send</button>
+            </form>
+        </div>
+
+    </div>
+    <footer class="footer">
+        <nav class="navigation">
+            <ul>
+                <li><a href="#terms">Terms of Service</a></li>
+                <li><a href="#copy">Copyright</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
